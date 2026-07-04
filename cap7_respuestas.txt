@@ -1,0 +1,32 @@
+Respuestas Capítulo 7
+
+1.- A, B, D | Los records pueden tener campos estáticos, ser final implícitamente y sobrescribir métodos. No pueden ser abstract y sus componentes son finales. 
+2.- A, B, D, E | TurtleFrog es asignable a Frog, TurtleFrog, CanHop y var. BrazilianHornedFrog y Long no son compatibles.
+3.- A | ordinal() devuelve 0, 1 y 2 según el orden de declaración. 
+4.- C | Una subclase de una clase sealed debe ser final,sealed o non-sealed. 
+5.- E | Beetle no implementa getNumberOfSections(),por lo que no compila. 
+6.- D, E | Un método abstract no puede tener cuerpo y una clase no puede extends una interfaz. 
+7.- E | El método implementado debe ser public; aquí reduce visibilidad. 
+8.- A | private para el atributo y public para modificador y getter. 
+9.- A, E, F | Se aceptan instancias de Snake, sus subclases y null. 
+10.- C, E | Leopard puede devolver List; Panther debe devolver ArrayList.
+11.- C | Una clase interna no estática no puede tener un static que no sea constante. 
+12.- A, B, E | La encapsulación usa atributos privados y getters/setters. 
+13.- G | switch sobre un enum null lanza NullPointerException. 
+14.- A, C, D, E | Las clases/interfaces sealed restringen herencia e implementación. 
+15.- C, F | Los métodos estáticos pueden invocarse con la clase o una instancia. 
+16.- E | Una clase static anidada no accede a miembros de instancia externos. 
+17.- E, G | Un método con cuerpo requiere default/static/private; protected no es válido.
+18.- E | Desde un método static no puede crearse directamente una clase interna. 
+19.- G | Todos los valores del enum deben implementar el método abstracto. 
+20.- A, F | Override depende del objeto; hieden (static) del tipo de referencia.
+21.- E | El constructor compacto puede lanzar una excepción; no puede asignar directamente a los componentes. 
+22.- C, D, G | Una clase interna requiere instancia externa; la static no. 
+23.- D | Swim.super.perform() invoca el método default de esa interfaz. 
+24.- B, E | Un método static no puede llamar métodos de instancia y un private static no puede llamar a un private de instancia. 
+25.- B | Zebra.this.x accede al campo de la clase externa (24). 
+26.- G | El enum compila correctamente; las constantes pueden sobrescribir métodos. 
+27.- B, C, D, G | El compilador genera accessors, toString(), equals() y hashCode(). 
+28.- A, B, C, D | Todos contienen errores excepto Spider. 
+29.- F | Hay tres errores de compilación: llamadas recursivas a this() en ambos constructores y cast inválido. 
+30.- A, B, D, E, F | Todas esas declaraciones sealed incumplen alguna regla; EmperorTamarin es válida.
